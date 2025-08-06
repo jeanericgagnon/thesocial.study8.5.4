@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Allow crawling of static assets
+Allow: /*.js$
+Allow: /*.css$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.svg$
+Allow: /*.ico$
+Allow: /*.webp$
+
+# Rate limiting
+Crawl-delay: 1
+
+# Sitemaps
+Sitemap: https://thesocial.study/sitemap.xml
